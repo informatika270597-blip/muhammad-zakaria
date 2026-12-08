@@ -1,0 +1,294 @@
+
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#080b16">
+    <meta name="description" content="Personal portfolio of Muhammad Zakaria">
+    <title>Muhammad Zakaria | About Me</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- BACKGROUND EFFECT -->
+    <div class="ambient ambient-one"></div>
+    <div class="ambient ambient-two"></div>
+    <div class="particles" id="particles"></div>
+
+    <!-- LOADING SCREEN -->
+    <div class="loader" id="loader">
+        <div class="loader-content">
+            <h1>Z<span>.</span></h1>
+            <div class="loader-line"></div>
+            <p>LOADING EXPERIENCE</p>
+        </div>
+    </div>
+
+    <!-- NAVBAR -->
+    <header>
+        <nav class="navbar">
+            <a href="index.html" class="logo">PORTO<span>.</span></a>
+
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html" class="active">About Me</a></li>
+            </ul>
+
+            <a href="index.html" class="nav-btn">
+                Back Home ↗
+            </a>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- ABOUT HERO -->
+        <section class="about-hero">
+
+            <div class="about-image reveal">
+                <div class="image-glow"></div>
+
+                <div class="image-frame">
+                    <img
+                        src="\\12.12.12.10\drive client\Drive_Ikhwan\Labkom Ikhwan_6\Downloads\Potret Monokrom dengan Medali Prestasi.png"
+                        alt="Foto Muhammad Zakaria"
+                    >
+                </div>
+
+                <div class="image-label">
+                    ✦ THIS IS ME
+                </div>
+
+                <div class="floating-tag tag-one">
+                    CREATIVE MIND ✦
+                </div>
+
+                <div class="floating-tag tag-two">
+                    ALWAYS LEARNING
+                </div>
+            </div>
+
+            <div class="about-content reveal">
+
+                <p class="welcome">
+                    <span class="welcome-dot"></span>
+                    GET TO KNOW ME
+                </p>
+
+                <h1>
+                    ABOUT
+                    <span class="gradient">ME.</span>
+                </h1>
+
+                <p class="description">
+                    Halo! Nama saya MUHAMMAD ZAKARIA.
+                    Saya seorang pelajar yang memiliki ketertarikan
+                    dalam dunia teknologi, desain grafis, bisnis,
+                    dan pengembangan diri.
+
+                    Saya senang mempelajari hal baru dan mencoba
+                    berbagai pengalaman untuk meningkatkan kemampuan.
+                </p>
+
+                <div class="info-grid">
+
+                    <div class="info-card">
+                        <span>01 / NAMA</span>
+                        <h3>MUHAMMAD ZAKARIA</h3>
+                    </div>
+
+                    <div class="info-card">
+                        <span>02 / STATUS</span>
+                        <h3>STUDENT</h3>
+                    </div>
+
+                    <div class="info-card">
+                        <span>03 / HOBI</span>
+                        <h3>READING A NOVEL & TRAVELLING</h3>
+                    </div>
+
+                    <div class="info-card">
+                        <span>04 / MINAT</span>
+                        <h3>TECHNOLOGY</h3>
+                    </div>
+
+                </div>
+
+                <a href="index.html" class="primary-btn">
+                    ← Back to Home
+                    <span>↗</span>
+                </a>
+
+            </div>
+        </section>
+
+        <!-- JOURNEY -->
+        <section class="journey">
+
+            <div class="section-heading reveal">
+                <p class="welcome">MY PERSONAL JOURNEY</p>
+
+                <h2>
+                    My <span class="gradient">Journey</span>
+                </h2>
+
+                <p class="journey-subtitle">
+                    Every great achievement starts with a small step.
+                </p>
+            </div>
+
+            <div class="journey-grid">
+
+                <div class="journey-card reveal">
+                    <div class="journey-number">01</div>
+                    <span>01 — LEARNING</span>
+                    <h3>Start Learning</h3>
+                    <p>
+                        Mulai mengenal dunia teknologi dan desain.
+                    </p>
+                    <div class="card-arrow">↗</div>
+                </div>
+
+                <div class="journey-card reveal">
+                    <div class="journey-number">02</div>
+                    <span>02 — CREATING</span>
+                    <h3>Build Something</h3>
+                    <p>
+                        Mencoba membuat karya dan proyek pribadi.
+                    </p>
+                    <div class="card-arrow">↗</div>
+                </div>
+
+                <div class="journey-card reveal">
+                    <div class="journey-number">03</div>
+                    <span>03 — GROWING</span>
+                    <h3>Keep Improving</h3>
+                    <p>
+                        Terus belajar untuk menjadi lebih baik.
+                    </p>
+                    <div class="card-arrow">↗</div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- QUOTE -->
+        <section class="quote-section reveal">
+            <div class="quote-mark">“</div>
+            <h2>
+                DREAM BIG.<br>
+                <span class="gradient">START SMALL.</span><br>
+                KEEP GOING.
+            </h2>
+            <p>Progress is better than perfection.</p>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>© 2026 MUHAMMAD ZAKARIA. All Rights Reserved.</p>
+        <p class="footer-credit">DESIGNED WITH PASSION ✦</p>
+    </footer>
+
+    <!-- MUSIC -->
+    <audio id="backgroundMusic" loop>
+        <source src="assets/music.mp3" type="audio/mpeg">
+    </audio>
+
+    <button class="music-button" id="musicButton">
+        ♪ Play Music
+    </button>
+
+    <!-- SCRIPT -->
+    <script>
+
+        // LOADING SCREEN
+        window.addEventListener("load", () => {
+            setTimeout(() => {
+                document.getElementById("loader").classList.add("loaded");
+            }, 700);
+        });
+
+        // SCROLL REVEAL
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add("show");
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, {
+            threshold: 0.12
+        });
+
+        document.querySelectorAll(".reveal").forEach(element => {
+            observer.observe(element);
+        });
+
+        // PARTICLES
+        const particleContainer = document.getElementById("particles");
+
+        for (let i = 0; i < 35; i++) {
+            const particle = document.createElement("span");
+            particle.className = "particle";
+
+            particle.style.left = Math.random() * 100 + "%";
+            particle.style.top = Math.random() * 100 + "%";
+            particle.style.animationDelay = Math.random() * 6 + "s";
+            particle.style.animationDuration =
+                (4 + Math.random() * 6) + "s";
+
+            particleContainer.appendChild(particle);
+        }
+
+        // 3D CARD HOVER
+        document.querySelectorAll(".info-card, .journey-card")
+        .forEach(card => {
+
+            card.addEventListener("mousemove", (e) => {
+                if (window.matchMedia("(hover: none)").matches) return;
+
+                const rect = card.getBoundingClientRect();
+
+                const x = e.clientX - rect.left;
+                const y = e.clientY - rect.top;
+
+                const rotateX = ((y / rect.height) - 0.5) * -8;
+                const rotateY = ((x / rect.width) - 0.5) * 8;
+
+                card.style.transform =
+                    `perspective(800px) rotateX(${rotateX}deg) rotateY(${rotateY}deg) translateY(-5px)`;
+            });
+
+            card.addEventListener("mouseleave", () => {
+                card.style.transform = "";
+            });
+
+        });
+
+        // MUSIC PLAYER
+        const music = document.getElementById("backgroundMusic");
+        const musicButton = document.getElementById("musicButton");
+
+        musicButton.addEventListener("click", async () => {
+            try {
+                if (music.paused) {
+                    await music.play();
+                    musicButton.textContent = "♫ Pause Music";
+                } else {
+                    music.pause();
+                    musicButton.textContent = "♪ Play Music";
+                }
+            } catch (error) {
+                musicButton.textContent = "Audio unavailable";
+            }
+        });
+
+    </script>
+
+</body>
+</html>
